@@ -1,0 +1,36 @@
+#include<stdio.h>
+
+int main ()
+{
+
+int i, j, n, T;
+scanf("%d", &n);
+int t[n];
+
+for (i = 0; i < n; i++)
+{
+ scanf("%d", &t[i]);
+}
+
+for (i = 0; i < n; i++)
+{
+ for (j = i + 1; j < n; j++)
+ {
+  if (t[j] < t[i])
+  {
+    T = t[i];
+    t[j] = t[i];
+    t[j] = T;
+  }
+    
+ }
+  
+}
+for (i = 0; i < n; i++)
+{
+    printf("%d", t[i]);
+}
+
+
+    return 0;
+}
